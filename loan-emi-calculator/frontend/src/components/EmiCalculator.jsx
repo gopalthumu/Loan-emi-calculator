@@ -97,7 +97,7 @@ const EmiCalculator = () => {
 
   return (
     <div className="calculator-card">
-      <h2>Loan EMI Calculator</h2>
+      <h2>Simple Loan EMI Calculator</h2>
       <form onSubmit={handleCalculate} noValidate>
         <div className="form-group">
           <label htmlFor="principal">Loan Amount (₹)</label>
