@@ -11,6 +11,8 @@ const EmiCalculator = () => {
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
 
+  const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080';
+
   const formatINR = (value) => {
     return new Intl.NumberFormat('en-IN', {
       style: 'currency',
@@ -56,7 +58,7 @@ const EmiCalculator = () => {
 
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:8080/api/emi/calculate', {
+      const response = await fetch(`${API_BASE_URL}/api/emi/calculate`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
